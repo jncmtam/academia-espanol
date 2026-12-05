@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia de Español · A1–C2</title>
+<meta name="description" content="Hệ thống tự học tiếng Tây Ban Nha toàn diện A1–C2: ngữ pháp, từ vựng, ngữ âm, bốn kỹ năng, DELE/SIELE, so sánh Tây Ban Nha – Mỹ Latinh.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4441c'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='white'%3E%C3%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Mở menu"></button>
+    <a class="brand" href="#/"><span class="brand-mark">ñ</span><span class="brand-text">Academia <em>de Español</em></span></a>
+    <form class="search" id="searchForm" role="search">
+      <span class="search-ico" aria-hidden="true"></span>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="Tìm: subjuntivo, coger, voseo, por/para…" aria-label="Tìm kiếm kiến thức">
+      <kbd>/</kbd>
+    </form>
+    <div class="level-filter" id="levelFilter" role="group" aria-label="Lọc theo cấp độ"></div>
+    <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện"></button>
+  </header>
+  <nav class="sidebar" id="sidebar" aria-label="Điều hướng chính"></nav>
+  <div class="scrim" id="scrim"></div>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Dữ liệu học liệu (độc lập, chỉ dành cho tiếng Tây Ban Nha) -->
+<script src="data/_init.js"></script>
+<script src="data/levels.js"></script>
+<script src="data/grammar-1.js"></script>
+<script src="data/grammar-2.js"></script>
+<script src="data/grammar-3.js"></script>
+<script src="data/vocab.js"></script>
+<script src="data/phonetics.js"></script>
+<script src="data/thinking.js"></script>
+<script src="data/variation.js"></script>
+<script src="data/skills.js"></script>
+<script src="data/tips.js"></script>
+<script src="data/exams.js"></script>
+<script src="data/plan.js"></script>
+<script src="data/resources.js"></script>
+<script src="data/practice.js"></script>
+<!-- Ứng dụng -->
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/views.js"></script>
+<script src="assets/js/views-extra.js"></script>
+<script src="assets/js/tools.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

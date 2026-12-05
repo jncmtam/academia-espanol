@@ -1,0 +1,13 @@
+# Tiến độ học cá nhân và bản sao lưu — không đưa lên kho mã
+userdata/
+
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
